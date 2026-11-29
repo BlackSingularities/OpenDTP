@@ -31,7 +31,34 @@
         "dokumenty z AI",
         "eksport DOCX i PDF 1:1"
       ],
-      "meta": "Windows 10 i 11"
+      "meta": "Windows 10 i 11",
+      "en": {
+        "file": "windows-en.png",
+        "title": "Text *in any shape*",
+        "lead": "A word processor and layout program: text in shapes drawn with nodes, wrapping, columns, charts and export to Word and PDF.",
+        "features": [
+          "wrapping along the outline",
+          "columns and drop caps",
+          "Polish orphan control",
+          "documents from AI",
+          "1:1 DOCX and PDF export"
+        ],
+        "meta": "Windows 10 and 11",
+        "shots": [
+          {
+            "caption": "Text shapes"
+          },
+          {
+            "caption": "Columns"
+          },
+          {
+            "caption": "Leaflet"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "word processor and page layout"
+  }
 }
