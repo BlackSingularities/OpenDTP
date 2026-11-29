@@ -1,12 +1,25 @@
-# OpenDTP
+<!-- header:start -->
+<h1 align="center">OpenDTP</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/windows.png" alt="OpenDTP – Windows" width="460">
+  <a href="https://redzikowski.com/portfolio/opendtp"><img src="docs/readme/icon.png" alt="OpenDTP" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/opendtp">redzikowski.com/portfolio/opendtp</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Edytor tekstu i program do składu dla Windows – tekst w dowolnych kształtach z węzłów, opływanie, kolumny, wykresy, generowanie dokumentów przez AI i eksport do Worda i PDF.</strong><br>
+  <em>Edytor tekstu i program do składu dla Windows – tekst w dowolnych kształtach z węzłów, opływanie, kolumny, wykresy, generowanie dokumentów przez AI i eksport do Worda i PDF.</em>
+</p>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/opendtp"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenDTP?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Tekst wpisany w gwiazdę i opływający jej kontur, karta Kształty tekstu" width="860">
+</p>
+<!-- header:end -->
 
 Edytor tekstu i program do składu dokumentów dla Windows 10 i 11. Natywny program w Rust ze Slint i własnym silnikiem składu: tekst w dowolnych kształtach, opływanie, kolumny, wykresy, generowanie dokumentów przez AI i eksport 1:1 do Worda i PDF.
 
@@ -50,3 +63,13 @@ Wydania buduje GitHub Actions po wypchnięciu tagu `v*` (np. `v0.1.0`): instalat
 ---
 
 Pomysł i wykonanie: Adam Rędzikowski · [redzikowski.com](https://redzikowski.com) · [Postaw kawę](https://buycoffee.to/adamredzikowski)
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/windows.png" alt="OpenDTP – Windows" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/opendtp">redzikowski.com/portfolio/opendtp</a></p>
+<!-- posters:end -->
