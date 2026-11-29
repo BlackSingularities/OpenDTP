@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Edytor tekstu i program do składu dla Windows – tekst w dowolnych kształtach z węzłów, opływanie, kolumny, wykresy, generowanie dokumentów przez AI i eksport do Worda i PDF.</strong><br>
-  <em>Edytor tekstu i program do składu dla Windows – tekst w dowolnych kształtach z węzłów, opływanie, kolumny, wykresy, generowanie dokumentów przez AI i eksport do Worda i PDF.</em>
+  <em>A word processor and page layout program for Windows – text in any shape drawn with nodes, text wrapping, columns, charts, AI document generation and export to Word and PDF.</em>
 </p>
 
 <p align="center">
