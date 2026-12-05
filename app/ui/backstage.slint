@@ -1396,6 +1396,13 @@ export component Backstage inherits Rectangle {
                         }
                     }
                     Button {
+                        label: "PayPal";
+                        tip: "paypal.me/AdamRedzikowski";
+                        clicked => {
+                            App.cmd("support-paypal", "");
+                        }
+                    }
+                    Button {
                         tip: @tr("Sprawdź teraz, czy jest nowsza wersja");
                         label: @tr("Sprawdź aktualizacje");
                         icon: Icons.refresh-cw;

@@ -2,7 +2,7 @@
 //! żeby interfejs nie musiał znać podziału na crate'y.
 
 pub use opendtp_ai::ai;
-pub use opendtp_base::{fsx, lang, log, paths, trf, util, version, AUTHOR_LINE, AUTHOR_URL, SUPPORT_URL};
+pub use opendtp_base::{fsx, lang, log, paths, trf, util, version, AUTHOR_LINE, AUTHOR_URL, PAYPAL_URL, SUPPORT_URL};
 pub use opendtp_doc::{edit, geom, model, styles};
 pub use opendtp_format::{library, wmf, wmf_svg};
 pub use opendtp_render::{layout, paint, preflight, raster, sample};

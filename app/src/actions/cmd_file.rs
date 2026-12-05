@@ -152,6 +152,10 @@ pub(super) fn handle(st: &mut State, ui: &crate::AppWindow, app: &App, unit: i32
             let _ = open::that(opendtp_core::SUPPORT_URL);
             return Flow::Skip;
         }
+        "support-paypal" => {
+            let _ = open::that(opendtp_core::PAYPAL_URL);
+            return Flow::Skip;
+        }
         "check-update" => {
             check_update(true);
             return Flow::Skip;
